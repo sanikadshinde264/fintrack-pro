@@ -88,7 +88,7 @@ function displayExpenses() {
         row.innerHTML = `
             <td>${expense.name}</td>
             <td><span class="category-badge badge-${expense.category}">${expense.category}</span></td>
-            <td style="font-weight: 600; color: #fff;">₹${expense.amount.toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}</td>
+            <td style="font-weight: 600; color: #1c1917;">₹${expense.amount.toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}</td>
             <td>${formatDate(expense.date)}</td>
             <td>
                 <button class="delete-btn" onclick="deleteExpense(${globalIndex}, this.parentNode.parentNode)">
@@ -166,12 +166,12 @@ function updateChart() {
             datasets: [{
                 data: dataValues,
                 backgroundColor: [
-                    '#ff0080', // Food
-                    '#00ffff', // Bills
-                    '#ff7b00', // Shopping
-                    '#d8006c', // Entertainment
-                    '#00b3b3', // Travel
-                    '#b35600'  // Other
+                    '#b45309', // Food
+                    '#0f766e', // Bills
+                    '#1e3a5f', // Shopping
+                    '#7c3aed', // Entertainment
+                    '#0891b2', // Travel
+                    '#64748b'  // Other
                 ],
                 borderWidth: 0,
                 hoverOffset: 6
@@ -184,20 +184,20 @@ function updateChart() {
                 title: {
                     display: true,
                     text: 'Expense Breakdown by Category Name',
-                    color: '#e2e8f0',
+                    color: '#1c1917',
                     font: { family: 'Plus Jakarta Sans', size: 14, weight: '600' },
                     padding: { bottom: 10 }
                 },
                 legend: {
                     position: 'right',
                     labels: {
-                        color: '#94a3b8',
+                        color: '#57534e',
                         font: { family: 'Plus Jakarta Sans', size: 11 },
                         padding: 12
                     }
                 },
                 tooltip: {
-                    backgroundColor: '#110f24',
+                    backgroundColor: '#1c1917',
                     titleFont: { family: 'Plus Jakarta Sans', size: 13 },
                     bodyFont: { family: 'Plus Jakarta Sans', size: 13 },
                     callbacks: {
